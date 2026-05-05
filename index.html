@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Kelompok 6 | Pet Care & Supplies — Ceria & Ramah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Shapes Background -->
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+
+  <!-- Music Toggle Button -->
+  <div class="music-toggle" id="musicToggle">
+    <i class="fas fa-music"></i>
+    <span class="music-text">Musik</span>
+  </div>
+  <audio id="bgMusic" loop preload="none">
+    <source src="santai.mp4" type="audio/mpeg">
+  </audio>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-paw"></i> Kelompok 6 <span>PetCare</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+        <li><a href="#hewan"><i class="fas fa-dog"></i> Hewan</a></li>
+        <li><a href="#supplies"><i class="fas fa-store"></i> Supplies</a></li>
+        <li><a href="#gallery"><i class="fas fa-images"></i> Galeri</a></li>
+        <li><a href="#testimoni"><i class="fas fa-star"></i> Testimoni</a></li>
+        <li><a href="#kontak"><i class="fas fa-envelope"></i> Kontak</a></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+<main>
+  <div class="container" id="home">
+    <!-- Hero Section -->
+    <div class="hero">
+      <div class="hero-badge">🐾 Best Pet Care 2026 🐾</div>
+      <h1>🐕 Kelompok 6 • Pet Care & Supplies 🐈‍⬛</h1>
+      <div class="badge"><i class="fas fa-paw"></i> Ceria, warna-warni playful, dan ramah <i class="#" style="color:#FF6B6B;"></i></div>
+      <p> Setiap hewan punya cerita & kebutuhan unik! Temukan teman berbulu, bersirip, atau berbulu halus dengan penjelasan lengkap & foto imut </p>
+      <div class="hero-buttons">
+        <a href="#hewan" class="btn-primary"><i class="fas fa-heart"></i> Jelajahi Hewan</a>
+        <a href="#kontak" class="btn-secondary"><i class="fas fa-calendar-alt"></i> Konsultasi Gratis</a>
+      </div>
+    </div>
+
+    <!-- Counter Section -->
+    <div class="counter-section">
+      <div class="counter-item">
+        <div class="counter-number" data-target="1250">0</div>
+        <div class="counter-label"><i class="fas fa-dog"></i> Hewan Terawat</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="890">0</div>
+        <div class="counter-label"><i class="fas fa-smile"></i> Pelanggan Bahagia</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="3500">0</div>
+        <div class="counter-label"><i class="fas fa-box"></i> Produk Terjual</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="24">0</div>
+        <div class="counter-label"><i class="fas fa-clock"></i> Jam Layanan</div>
+      </div>
+    </div>
+
+    <!-- Grid Hewan -->
+    <div id="hewan">
+      <div class="section-title">
+        <i class="fas fa-paw"></i> Haii Teman-Teman <i class="#" style="color:#FF8A5C;"></i>
+      </div>
+      <div class="pet-grid">
+        <div class="pet-card">
+          <div class="pet-img"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500&h=350&fit=crop" alt="Anjing" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-dog"></i> Anjing Si Ceria</div>
+            <div class="pet-desc"> Anjing adalah sahabat setia yang ceria dan penuh energi. Mereka butuh jalan-jalan rutin, mainan interaktif, serta kasih sayang.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> Hidung anjing sangat tajam!</div>
+            
+          </div>
+        </div>
+        <div class="pet-card">
+          <div class="pet-img"><img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=500&h=350&fit=crop" alt="Kucing" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-cat"></i> Kucing Anggun</div>
+            <div class="pet-desc"> Kucing mandiri namun penuh rasa ingin tahu. Mereka suka tempat tinggi, mainan bulu, dan kotak pasir bersih.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> 70% hidupnya untuk tidur!</div>
+            
+          </div>
+        </div>
+        <div class="pet-card">
+          <div class="pet-img"><img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=500&h=350&fit=crop" alt="Hamster" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-rat"></i> Hamster Mungil</div>
+            <div class="pet-desc"> Mamalia kecil yang aktif di malam hari. Suka berlari di roda, menggali, dan menyimpan makanan di pipi.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> Pipi bisa 2x lipat!</div>
+          
+          </div>
+        </div>
+        <div class="pet-card">
+          <div class="pet-img"><img src="https://images.unsplash.com/photo-1535241749838-299277b6305f?w=500&h=350&fit=crop" alt="Kelinci" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-rabbit"></i> Kelinci Lembut</div>
+            <div class="pet-desc"> Hewan herbivora dengan telinga panjang yang menggemaskan. Suka melompat dan makan sayuran segar.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> Lompat setinggi 1 meter!</div>
+            
+          </div>
+        </div>
+        <div class="pet-card">
+          <div class="pet-img"><img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=500&h=350&fit=crop" alt="Burung" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-dove"></i> Burung Nuri</div>
+            <div class="pet-desc"> Burung cerdas dan ramah, bisa meniru suara. Butuh sangkar luas, mainan gantung, dan variasi buah segar.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> Bisa hidup 80 tahun!</div>
+            
+          </div>
+        </div>
+        <div class="pet-card">
+          <div class="pet-img"><img src="ikan.jpeg" alt="Ikan" loading="lazy"></div>
+          <div class="pet-info">
+            <div class="pet-name"><i class="fas fa-fish"></i> Ikan Hias</div>
+            <div class="pet-desc"> Ikan cupang, koi, atau mas koki memberi ketenangan dengan gerakannya yang anggun. Perawatan mudah.</div>
+            <div class="fun-fact"><i class="fas fa-lightbulb"></i> Cupang buat sarang busa!</div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GALERI SECTION - DIRAPIKAN -->
+    <div id="gallery">
+      <div class="section-title">
+        <i class="fas fa-camera"></i> Momen Bahagia Bareng Hewan <i class="fas fa-heart"></i>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=500&h=400&fit=crop" alt="Anjing dan pemilik">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Happy Puppy</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=500&h=400&fit=crop" alt="Kucing lucu">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Meow Time</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?w=500&h=400&fit=crop" alt="Hamster">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Tiny Friend</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504006833117-8886a355efbf?w=500&h=400&fit=crop" alt="Kelinci">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Fluffy Bunny</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=500&h=400&fit=crop" alt="Burung">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Colorful Bird</div>
+        </div>
+        <div class="gallery-item">
+          <img src="ikan.jpeg" alt="Ikan hias">
+          <div class="gallery-overlay"><i class="fas fa-heart"></i> Aquarium Dreams</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUPPLIES SECTION -->
+    <div class="supplies-section" id="supplies">
+      <div class="supplies-title">
+        <i class="fas fa-store"></i> Pet Supplies & Aksesoris <i class="fas fa-paw"></i>
+      </div>
+      <div class="supplies-grid">
+        <div class="supply-item"><i class="fas fa-bone"></i> Snack sehat</div>
+        <div class="supply-item"><i class="fas fa-bed"></i> Tempat tidur lucu</div>
+        <div class="supply-item"><i class="fas fa-tshirt"></i> Jaket & aksesoris</div>
+        <div class="supply-item"><i class="fas fa-toy"></i> Mainan interaktif</div>
+        <div class="supply-item"><i class="fas fa-hand-sparkles"></i> Shampoo wangi</div>
+        <div class="supply-item"><i class="fas fa-water"></i> Tatakan minum</div>
+        <div class="supply-item"><i class="fas fa-tree"></i> Kucing pohon</div>
+        <div class="supply-item"><i class="fas fa-seedling"></i> Rumput kucing</div>
+      </div>
+      <div class="discount-banner">
+        <i class="fas fa-tag"></i> GRAND OPENING DISKON 20% UNTUK 100 PELANGGAN PERTAMA! <i class="fas fa-gift"></i>
+      </div>
+    </div>
+
+    <!-- TESTIMONI SECTION - DIRAPIKAN -->
+    <div id="testimoni">
+      <div class="section-title">
+        <i class="fas fa-star"></i> Apa Kata Pelanggan? <i class="fas fa-star"></i>
+      </div>
+      <div class="swiper testimoni-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimoni-card">
+              <i class="fas fa-quote-left"></i>
+              <p>"Pelayanannya ramah banget! Anjingku sekarang lebih sehat dan ceria setelah pakai produk dari Kelompok 6."</p>
+              <div class="testimoni-author">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sarah">
+                <span>Sarah Wijaya</span>
+              </div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimoni-card">
+              <i class="fas fa-quote-left"></i>
+              <p>"Kucingku suka banget sama mainan dari sini. Pengiriman cepat, warna-warni ceria, bikin hati senang!"</p>
+              <div class="testimoni-author">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rizki">
+                <span>Rizki Pratama</span>
+              </div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimoni-card">
+              <i class="fas fa-quote-left"></i>
+              <p>"Banyak pilihan supplies dan harganya bersahabat. Recomended banget buat pecinta hewan, pasti balik lagi!"</p>
+              <div class="testimoni-author">
+                <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Aulia">
+                <span>Aulia Ramadhani</span>
+              </div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimoni-card">
+              <i class="fas fa-quote-left"></i>
+              <p>"Timnya sangat perhatian dan memberikan tips perawatan yang bermanfaat. Makasih Kelompok 6, pelayanan top!"</p>
+              <div class="testimoni-author">
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Budi">
+                <span>Budi Santoso</span>
+              </div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimoni-card">
+              <i class="fas fa-quote-left"></i>
+              <p>"Hamsterku jadi lebih aktif dan sehat setelah pakai produk rekomendasi dari sini. Terima kasih Kelompok 6!"</p>
+              <div class="testimoni-author">
+                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Diana">
+                <span>Diana Kartika</span>
+              </div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+
+    <!-- TIPS SECTION -->
+    <div class="tips-section" id="tips">
+      <div class="tips-card">
+        <div class="tips-text">
+          <h3><i class="fas fa-clinic-medical"></i> Tips Pet Care dari Kelompok 6</h3>
+          <p>✨ Selalu sediakan air bersih setiap hari. Kunjungi dokter hewan secara berkala. Beri nutrisi seimbang sesuai jenis hewan. Jangan lupa ajak bermain dan beri lingkungan yang aman & penuh warna! ✨</p>
+          <div class="tips-list">
+            <span><i class="fas fa-check-circle"></i> Grooming rutin</span>
+            <span><i class="fas fa-check-circle"></i> Vaksinasi tepat waktu</span>
+            <span><i class="fas fa-check-circle"></i> Mainan edukatif</span>
+          </div>
+        </div>
+        <div class="tips-icon">🐕‍🦺🐈‍⬛🐇</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="footer-container">
+      <div class="footer-col">
+        <div class="footer-logo"><i class="fas fa-paw"></i> Kelompok 6 <span>PetCare</span></div>
+        <p>Melayani kebutuhan hewan kesayangan dengan penuh cinta, warna-warni ceria, dan keramahan tanpa batas.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Tautan</h4><ul><li><a href="#home">Beranda</a></li><li><a href="#hewan">Jenis Hewan</a></li><li><a href="#supplies">Produk</a></li><li><a href="#gallery">Galeri</a></li></ul></div>
+      <div class="footer-col"><h4>Kontak Kami</h4><ul><li><i class="fas fa-map-marker-alt"></i> Jl. Pet Lovers No. 6, Surabaya</li><li><i class="fas fa-phone"></i> +62 812 3456 7890</li><li><i class="fas fa-envelope"></i> hello@kelompok6petcare.com</li><li><i class="fas fa-clock"></i> Senin - Sabtu: 09.00 - 20.00</li></ul></div>
+      <div class="footer-col"><h4>Newsletter</h4><p>Dapatkan promo & tips lucu!</p><div class="newsletter"><input type="email" placeholder="Email kamu..."><button><i class="fas fa-paper-plane"></i></button></div></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Kelompok 6 – Pet Care & Supplies | Ceria, warna-warni playful, ramah 🐾</p></div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+
+
+</div>
+</body>
+</html>
